@@ -1,0 +1,87 @@
+.page {
+  padding: 2rem 1rem 3rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 0.35rem;
+  color: var(--sl-text);
+}
+
+.lead {
+  color: var(--sl-muted);
+  margin-bottom: 1.5rem;
+  max-width: 640px;
+}
+
+.stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.statCard {
+  flex: 1;
+  min-width: 200px;
+  border: none;
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+  background: var(--sl-bg-elevated);
+}
+
+.statLabel {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--sl-muted);
+  margin-bottom: 0.25rem;
+}
+
+.statValue {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--sl-text);
+}
+
+.tableWrap {
+  background: var(--sl-bg-elevated);
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+  overflow: hidden;
+}
+
+.strong {
+  font-weight: 600;
+  color: var(--sl-text);
+}
+
+.muted {
+  font-size: 0.85rem;
+  color: var(--sl-muted);
+}
+
+.empty {
+  padding: 2rem;
+  text-align: center;
+  color: var(--sl-muted);
+  background: var(--sl-bg-elevated);
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+}
+
+.payBtn {
+  background: var(--sl-accent) !important;
+  border-color: var(--sl-accent) !important;
+  white-space: nowrap;
+}
+
+.payBtn:hover:not(:disabled) {
+  filter: brightness(0.92);
+}
+
+.payBtn:disabled {
+  opacity: 0.5;
+}

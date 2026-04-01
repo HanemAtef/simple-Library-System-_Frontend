@@ -1,0 +1,52 @@
+.card {
+  border: none;
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+  background: var(--sl-bg-elevated);
+  height: 100%;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(20, 90, 107, 0.15);
+}
+
+.cover {
+  height: 200px;
+  object-fit: cover;
+}
+
+.title {
+  font-size: 1.05rem !important;
+  font-weight: 700 !important;
+}
+
+.desc {
+  font-size: 0.875rem;
+  color: var(--sl-muted);
+}
+
+.actions {
+  margin-top: auto;
+}
+
+.primaryOutline {
+  border-color: var(--sl-primary) !important;
+  color: var(--sl-primary) !important;
+}
+
+.primaryOutline:hover {
+  background: rgba(20, 90, 107, 0.08) !important;
+}
+
+.borrowBtn {
+  background: var(--sl-accent) !important;
+  border-color: var(--sl-accent) !important;
+}
+
+.borrowBtn:hover {
+  filter: brightness(0.92);
+}

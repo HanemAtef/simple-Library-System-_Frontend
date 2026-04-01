@@ -1,0 +1,45 @@
+.page {
+  padding: 2rem 1rem 3rem;
+  max-width: 1140px;
+  margin: 0 auto;
+}
+
+.cover {
+  height: 300px;
+  object-fit: cover;
+  border-radius: 10px 10px 0 0;
+}
+
+.card {
+  border: none;
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+  background: var(--sl-bg-elevated);
+}
+
+.reviewForm {
+  background: rgba(20, 90, 107, 0.06) !important;
+  border: 1px solid rgba(20, 90, 107, 0.12);
+  border-radius: var(--sl-radius);
+}
+
+.reviewRow {
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+}
+
+.reviewActions {
+  flex-shrink: 0;
+  margin-left: 0.5rem;
+}
+
+.muted {
+  color: var(--sl-muted);
+  font-size: 0.85rem;
+}
+
+.warn {
+  color: #b91c1c;
+  font-size: 0.875rem;
+}

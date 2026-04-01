@@ -1,0 +1,12 @@
+.footer {
+  background: var(--sl-primary-dark);
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+  padding: 1.25rem 1rem;
+  margin-top: auto;
+}
+
+.text {
+  margin: 0;
+  font-size: 0.9rem;
+}

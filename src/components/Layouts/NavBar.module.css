@@ -1,0 +1,84 @@
+.bar {
+  background: linear-gradient(
+    135deg,
+    var(--sl-primary) 0%,
+    var(--sl-primary-dark) 100%
+  );
+  box-shadow: 0 4px 20px rgba(10, 61, 73, 0.25);
+}
+
+.brand {
+  font-weight: 700;
+  color: #fff !important;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.brand:hover {
+  color: rgba(255, 255, 255, 0.92) !important;
+}
+
+.brandIcon {
+  font-size: 1.35rem;
+}
+
+.link {
+  color: rgba(255, 255, 255, 0.88) !important;
+  font-weight: 500;
+}
+
+.link:hover {
+  color: #fff !important;
+}
+
+.dropdown :global(.dropdown-toggle) {
+  color: rgba(255, 255, 255, 0.92) !important;
+  font-weight: 500;
+}
+
+.dropdown :global(.dropdown-toggle)::after {
+  margin-left: 0.35rem;
+}
+
+.dropdownTitle {
+  display: inline-flex;
+  align-items: center;
+}
+
+.greeting {
+  color: rgba(255, 255, 255, 0.92);
+  padding: 0.5rem 0.75rem;
+  display: flex;
+  align-items: center;
+  font-size: 0.95rem;
+}
+
+.outlineBtn {
+  border-color: rgba(255, 255, 255, 0.55) !important;
+  color: #fff !important;
+}
+
+.outlineBtn:hover {
+  background: rgba(255, 255, 255, 0.12) !important;
+}
+
+.solidBtn {
+  background: #fff !important;
+  border: none !important;
+  color: var(--sl-primary) !important;
+  font-weight: 600;
+}
+
+.solidBtn:hover {
+  background: rgba(255, 255, 255, 0.92) !important;
+  color: var(--sl-primary-dark) !important;
+}
+
+.toggler {
+  border-color: rgba(255, 255, 255, 0.45);
+}
+
+.toggler :global(.navbar-toggler-icon) {
+  filter: invert(1);
+}

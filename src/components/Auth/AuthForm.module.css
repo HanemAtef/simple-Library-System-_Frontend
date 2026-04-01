@@ -1,0 +1,47 @@
+.shell {
+  min-height: calc(100vh - 200px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem 1rem;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  border: none;
+  border-radius: var(--sl-radius);
+  box-shadow: var(--sl-shadow);
+  background: var(--sl-bg-elevated);
+}
+
+.registerCard {
+  max-width: 450px;
+}
+
+.title {
+  text-align: center;
+  margin-bottom: 1.25rem;
+  font-weight: 700;
+  color: var(--sl-text);
+}
+
+.submit {
+  background: var(--sl-primary) !important;
+  border-color: var(--sl-primary) !important;
+  font-weight: 600;
+}
+
+.submit:hover {
+  background: var(--sl-primary-dark) !important;
+  border-color: var(--sl-primary-dark) !important;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.footer a {
+  font-weight: 500;
+}

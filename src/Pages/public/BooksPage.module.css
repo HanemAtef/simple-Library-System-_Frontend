@@ -1,0 +1,28 @@
+.page {
+  padding: 2rem 1rem 3rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.25rem;
+  color: var(--sl-text);
+}
+
+.search {
+  margin-bottom: 1.5rem;
+}
+
+.search :global(.form-control) {
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  padding: 0.65rem 1rem;
+}
+
+.empty {
+  text-align: center;
+  color: var(--sl-muted);
+  padding: 2rem;
+}
